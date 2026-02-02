@@ -1,0 +1,1 @@
+<h2 class="libre-baskerville-bold text-3xl md:text-4xl text-white">{{ $slot }}</h2>

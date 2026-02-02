@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="canonical" href="/">
+        <meta name="description" content="Cirugía Laparoscópica Avanzada.">
+        <title>Dr. Francisco Javier Gil Cervantes</title>
+        <link rel="stylesheet" href="/assets/build/css/main.css?id=80ae0eb4006bc2d19317efef9eda11eb">
+        <link href="https://cdn.lineicons.com/5.0/lineicons.css" rel="stylesheet" />
+        <link rel="icon" type="image/png" href="/assets/images/favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="icon" type="image/svg+xml" href="/assets/images/favicon/favicon.svg" />
+        <link rel="shortcut icon" href="/assets/images/favicon/favicon.ico" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicon/apple-touch-icon.png" />
+        <link rel="manifest" href="/assets/images/favicon/site.webmanifest" />
+
+        <!-- HTML Meta Tags -->
+        <meta name="description" content="Cirugía Laparoscópica Avanzada.">
+
+        <!-- Facebook Meta Tags -->
+        <meta property="og:url" content="https://laparoscopiadrjaviergil.com">
+        <meta property="og:type" content="website">
+        <meta property="og:title" content="Dr. Francisco Javier Gil Cervantes">
+        <meta property="og:description" content="Cirugía Laparoscópica Avanzada.">
+        <meta property="og:image" content="https://opengraph.b-cdn.net/production/images/eac3ef02-5b84-4d74-8900-4b29c99500ba.jpg?token=QR8glyLsArxGVh9nTitUlqo7RotPvMHc5ihqd-8m4ZQ&height=630&width=1200&expires=33272464750">
+
+        <!-- Twitter Meta Tags -->
+        <meta name="twitter:card" content="summary_large_image">
+        <meta property="twitter:domain" content="laparoscopiadrjaviergil.com">
+        <meta property="twitter:url" content="https://laparoscopiadrjaviergil.com">
+        <meta name="twitter:title" content="Dr. Francisco Javier Gil Cervantes">
+        <meta name="twitter:description" content="Cirugía Laparoscópica Avanzada.">
+        <meta name="twitter:image" content="https://opengraph.b-cdn.net/production/images/eac3ef02-5b84-4d74-8900-4b29c99500ba.jpg?token=QR8glyLsArxGVh9nTitUlqo7RotPvMHc5ihqd-8m4ZQ&height=630&width=1200&expires=33272464750">
+
+        <!-- Meta Tags Generated via https://www.opengraph.xyz -->
+        <script defer src="/assets/build/js/main.js?id=0ea5a261c4cf2236e03ac3b59147cc6d"></script>
+    </head>
+    <body class="text-gray-900 font-sans antialiased poppins-regular">
+        <nav 
+    x-data="{ mobileMenuIsOpen: false, scrolled: false }" 
+    @click.away="mobileMenuIsOpen = false" 
+    x-init="window.addEventListener('scroll', () => { scrolled = window.scrollY > 50 })" 
+    :class="scrolled ? 'bg-blue-900' : 'bg-transparent'" 
+    class="flex items-center justify-between fixed w-full top-0 z-50 px-6 py-4 transition-colors duration-300"
+    aria-label="Menu Dr. Francisco Javier Gil Cervantes"
+>
+    <!-- Brand Logo -->
+    <a href="/" class="text-2xl font-bold text-neutral-900 dark:text-white">
+        <img class="max-w-72" src="/assets/images/logo.svg" alt="Logo Dr. Francisco Javier Gil Cervantes">
+    </a>
+    
+    <!-- Desktop Menu -->
+    <ul class="hidden items-center gap-4 md:flex">
+        <li class="py-4"><a href="/" class="w-full text-lg font-medium text-white focus:underline " aria-current="page" aria-label="inicio">Inicio</a></li>
+        <li class="py-4"><a href="/nosotros" class="w-full text-lg font-medium text-white focus:underline " aria-label="nosotros">Nosotros</a></li>
+        <li class="py-4"><a href="/servicios" class="w-full text-lg font-medium text-white focus:underline " aria-label="servicios">Servicios</a></li>
+        <li class="py-4"><a href="/contacto" class="w-full text-lg font-medium text-white focus:underline " aria-label="contacto">Contacto</a></li>
+    </ul>
+    
+    <!-- Mobile Menu Button -->
+    <button 
+        @click="mobileMenuIsOpen = !mobileMenuIsOpen" 
+        :aria-expanded="mobileMenuIsOpen" 
+        :class="mobileMenuIsOpen ? 'fixed top-6 right-6 z-20' : null" 
+        type="button" 
+        class="flex text-white md:hidden" 
+        aria-label="mobile menu" 
+        aria-controls="mobileMenu"
+    >
+        <svg x-cloak x-show="!mobileMenuIsOpen" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+        <svg x-cloak x-show="mobileMenuIsOpen" xmlns="http://www.w3.org/2000/svg" fill="none" aria-hidden="true" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+        </svg>
+    </button>
+    
+    <!-- Mobile Menu -->
+    <ul 
+        x-cloak 
+        x-show="mobileMenuIsOpen" 
+        x-transition:enter="transition motion-reduce:transition-none ease-out duration-300" 
+        x-transition:enter-start="-translate-y-full" 
+        x-transition:enter-end="translate-y-0" 
+        x-transition:leave="transition motion-reduce:transition-none ease-out duration-300" 
+        x-transition:leave-start="translate-y-0" 
+        x-transition:leave-end="-translate-y-full" 
+        id="mobileMenu" 
+        class="fixed max-h-svh overflow-y-auto inset-x-0 top-0 z-10 flex flex-col divide-y divide-neutral-300 rounded-b-md border-b border-neutral-300 px-6 pb-6 pt-20 md:hidden text-white bg-blue-600"
+    >
+        <li class="py-4"><a href="/" class="w-full text-lg font-medium text-white focus:underline " aria-current="page" aria-label="inicio">Inicio</a></li>
+        <li class="py-4"><a href="/nosotros" class="w-full text-lg font-medium text-white focus:underline " aria-label="nosotros">Nosotros</a></li>
+        <li class="py-4"><a href="/servicios" class="w-full text-lg font-medium text-white focus:underline " aria-label="servicios">Servicios</a></li>
+        <li class="py-4"><a href="/contacto" class="w-full text-lg font-medium text-white focus:underline " aria-label="contacto">Contacto</a></li>
+    </ul>
+</nav>
+        <section class="bg-gradient-to-t from-blue-800 to-blue-500 relative overflow-hidden pt-20 md:pt-0">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 px-5 items-center h-full relative z-20 pt-5 md:pt-0" data-aos="fade-up" data-aos-easing="ease-in-out" data-aos-duration="1000">
+        <div class="text-white flex items-center">
+            <div class="space-y-5">
+                <span class="text-xl libre-baskerville-bold">Confia tu vida en nuestro equipo</span>
+                <h1 class="libre-baskerville-bold text-5xl">Cirugía laparoscopica avanzada</h1>                <div class="poppins-regular text-base tracking-wide">
+    Con años de experiencia y un enfoque en técnicas mínimamente invasivas, yo y mi equipo estamos comprometido a ofrecer soluciones quirúrgicas precisas, seguras y con una rápida recuperación. Aquí encontrarás información sobre sus servicios, experiencia y cómo puede ayudarte a mejorar tu calidad de vida.
+</div>
+                 <div>
+                     <a href="/servicios">
+                         <button class="bg-white text-blue-700 py-3 px-5 rounded-xl poppins-semibold transition transform focus:scale-95 focus:ring-2 ring-blue-300 hover:-translate-y-1 duration-300 hover:shadow-2xl">
+    Ver procedimientos
+</button>                     </a>
+                 </div>
+            </div>
+        </div>
+       <picture class="flex items-end">
+           <source srcset="/assets/images/hero.webp" type="image/webp">
+            <img class="transform translate-y-12" src="/assets/images/hero.png" alt="Dr. Francisco Javier Gil Cervantes">
+       </picture>
+    </div>
+    <div class="absolute bottom-0 w-full left-0 transform rotate-180 scale-x-[-1] z-10">
+        <svg class="h-56" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" fill="#FFFFFF"><path d="M500 80.7C358 68 0 4 0 4V0h1000v84.7c-216 23.3-358 8.6-500-4Z" opacity=".3"></path><path d="M500 65.7C358 53 0 4 0 4V0h1000v62.7c-216 23.3-358 15.6-500 3Z" opacity=".5"></path><path d="M500 50.7C358 38 0 4 0 4V0h1000v40.7C784 64 642 63.3 500 50.7Z"></path></svg>
+    </div>
+    <div class="absolute bottom-0 right-20 z-0 transform scale-150">
+        <img src="/assets/images/iso.svg" alt="Fondo">
+    </div>
+</section><section class="px-5 py-10 md:py-16 space-y-10 relative z-0" data-aos="fade-up" data-aos-easing="ease-in-out" data-aos-duration="1000">
+    <div class="space-y-5 text-center max-w-6xl mx-auto relative z-20">
+        <span class="text-xl libre-baskerville-bold text-blue-900">Nuestros Servicios de Salud</span>        <h2 class="libre-baskerville-bold text-4xl text-blue-900">Transformamos Vidas con Procedimientos de Vanguardia</h2>    </div>
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 relative z-20 text-center">
+                    <div class="bg-white shadow-xl shadow-blue-100 rounded-2xl p-8 space-y-3 transition transform hover:-translate-y-2 duration-300">
+    <img class="h-16 mx-auto" src="/assets/images/icons/intestines-svgrepo-com.svg" alt="Icono Apéndice Laparoscopia">
+                <h4 class="text-xl libre-baskerville-bold text-blue-900">Apéndice Laparoscopia</h4>
+                <div class="tracking-wide prose prose-gray"><p>Tratamos casos de apendicitis con procedimientos quirúrgicos precisos, enfocados en tu pronta recuperación y cuidado integral.</p>
+</div>
+</div>                    <div class="bg-white shadow-xl shadow-blue-100 rounded-2xl p-8 space-y-3 transition transform hover:-translate-y-2 duration-300">
+    <img class="h-16 mx-auto" src="/assets/images/icons/stomach-5-svgrepo-com.svg" alt="Icono Hernía Hiatal">
+                <h4 class="text-xl libre-baskerville-bold text-blue-900">Hernía Hiatal</h4>
+                <div class="tracking-wide prose prose-gray"><p>La cirugía de hernia hiatal laparoscópica corrige el desplazamiento del estómago hacia el tórax, aliviando reflujo y acidez con un método mínimamente invasivo.</p>
+</div>
+</div>                    <div class="bg-white shadow-xl shadow-blue-100 rounded-2xl p-8 space-y-3 transition transform hover:-translate-y-2 duration-300">
+    <img class="h-16 mx-auto" src="/assets/images/icons/bile-cholescyst-gallbladder-svgrepo-com.svg" alt="Icono Vesícula Laparoscopica">
+                <h4 class="text-xl libre-baskerville-bold text-blue-900">Vesícula Laparoscopica</h4>
+                <div class="tracking-wide prose prose-gray"><p>La cirugía de vesícula laparoscópica elimina cálculos biliares de forma rápida y segura, con mínima invasión y pronta recuperación.</p>
+</div>
+</div>            </div>
+    <div class="flex justify-center">
+        <a href="/servicios">
+            <button class="bg-blue-700 text-white py-3 px-5 rounded-xl poppins-semibold transition transform focus:scale-95 focus:ring-2 ring-blue-300 hover:-translate-y-1 duration-300 hover:shadow-2xl shadow-blue-100">
+    Ver más procedimientos
+</button>        </a>
+    </div>
+    <div class="bg-blue-50 h-1/2 absolute -top-10 left-0 w-full z-0"></div>
+</section><section class="px-5 py-10 md:py-16 space-y-10 relative z-0" data-aos="fade-up" data-aos-easing="ease-in-out" data-aos-duration="1000">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <picture>
+            <source srcset="/assets/images/transformamos.webp" type="image/webp">
+            <img class="rounded-2xl" src="/assets/images/transformamos.jpeg" alt="Dr. Francisco Javier Gil Cervantes">
+        </picture>
+        <div class="space-y-5">
+            <h2 class="libre-baskerville-bold text-4xl text-blue-900">¡Transformamos vidas!</h2>            <div class="tracking-wide prose prose-gray">En nuestro compromiso por transformar vidas, ofrecemos cirugías avanzadas que no solo mejoran la salud, sino que también devuelven confianza y bienestar. Cada procedimiento es realizado con la más alta calidad, atención personalizada y el objetivo de marcar una diferencia significativa en la vida de nuestros pacientes.</div>            <div>
+                <span class="text-xl libre-baskerville-bold text-blue-900">Devolviendo salud, confianza y calidad de vida a cada paciente que confía en nosotros.</span>            </div>
+            <div>
+                <a href="/nosotros">
+                    <button class="bg-blue-700 text-white py-3 px-5 rounded-xl poppins-semibold transition transform focus:scale-95 focus:ring-2 ring-blue-300 hover:-translate-y-1 duration-300 hover:shadow-2xl shadow-blue-100">
+    Conocenos
+</button>                </a>
+            </div>
+        </div>
+    </div>
+</section><section class="px-5 py-10 md:py-16 space-y-10 relative z-0" data-aos="fade-up" data-aos-easing="ease-in-out" data-aos-duration="1000">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-9 gap-10 items-center text-white bg-blue-900 rounded-2xl shadow-xl shadow-blue-100">
+        <div class="space-y-5 md:col-span-4 p-10">
+            <h2 class="libre-baskerville-bold text-3xl md:text-4xl text-white">La mejor atención</h2>            <div class="poppins-regular text-base tracking-wide">
+    Con años de práctica en cirugía laparoscopica avanzada y cientos de pacientes satisfechos, el Dr. Francisco se ha consolidado como un experto en procedimientos de pérdida de peso. Su compromiso con la excelencia médica y su enfoque personalizado garantizan que cada paciente reciba la mejor atención y resultados que cambian vidas. Tu salud está en manos de un especialista reconocido y dedicado a tu bienestar.
+</div>
+            <div>
+                <a href="/nosotros">
+                    <button class="bg-white text-blue-700 py-3 px-5 rounded-xl poppins-semibold transition transform focus:scale-95 focus:ring-2 ring-blue-300 hover:-translate-y-1 duration-300 hover:shadow-2xl">
+    Conocenos
+</button>                </a>
+            </div>
+        </div>
+        <picture class="md:col-span-5">
+            <source srcset="/assets/images/cirugia.webp" type="image/webp">
+            <img class="rounded-2xl w-full" src="/assets/images/cirugia.jpg" alt="Dr. Francisco Javier Gil Cervantes">
+        </picture>
+    </div>
+</section><section class="px-5 py-10 md:py-16 space-y-10 relative z-0 bg-blue-50" data-aos="fade-up" data-aos-easing="ease-in-out" data-aos-duration="1000">
+    <div class="space-y-5 text-center max-w-6xl mx-auto relative z-20">
+        <span class="text-xl libre-baskerville-bold text-blue-900">Testimonios de nuestros clientes</span>        <h2 class="libre-baskerville-bold text-4xl text-blue-900">Sumate a gente que como tu dio un paso para mejorar su vida</h2>    </div>
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 relative z-20">
+                    <div class="bg-white shadow-xl shadow-blue-100 rounded-2xl p-8 space-y-3 transition transform hover:-translate-y-2 duration-300">
+    <div class="bg-teal-200 h-12 w-12 flex justify-center items-center rounded-full poppins-bold text-blue-900 text-lg">V</div>
+                <div class="text-xl text-amber-400">
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                    </div>
+                <div class="tracking-wide prose prose-gray poppins-light-italic">"Un gran doctor, demuestra un buen conocimiento en el área y siempre es atento a cualquier duda que se tiene."</div>
+                <h5 class="text-base libre-baskerville-bold text-blue-900">Vanessa Peralta</h5>
+</div>                    <div class="bg-white shadow-xl shadow-blue-100 rounded-2xl p-8 space-y-3 transition transform hover:-translate-y-2 duration-300">
+    <div class="bg-teal-200 h-12 w-12 flex justify-center items-center rounded-full poppins-bold text-blue-900 text-lg">A</div>
+                <div class="text-xl text-amber-400">
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                    </div>
+                <div class="tracking-wide prose prose-gray poppins-light-italic">"Excelente doctor, muy inteligente y súper capacitado, realiza su trabajo con dedicación!!"</div>
+                <h5 class="text-base libre-baskerville-bold text-blue-900">Alejandra Pérez Sánchez</h5>
+</div>                    <div class="bg-white shadow-xl shadow-blue-100 rounded-2xl p-8 space-y-3 transition transform hover:-translate-y-2 duration-300">
+    <div class="bg-teal-200 h-12 w-12 flex justify-center items-center rounded-full poppins-bold text-blue-900 text-lg">A</div>
+                <div class="text-xl text-amber-400">
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                    </div>
+                <div class="tracking-wide prose prose-gray poppins-light-italic">"Muy buen trato, un doctor muy humano y amable, gracias doctor."</div>
+                <h5 class="text-base libre-baskerville-bold text-blue-900">Ana Ishel Martínez Barajas</h5>
+</div>                    <div class="bg-white shadow-xl shadow-blue-100 rounded-2xl p-8 space-y-3 transition transform hover:-translate-y-2 duration-300">
+    <div class="bg-teal-200 h-12 w-12 flex justify-center items-center rounded-full poppins-bold text-blue-900 text-lg">K</div>
+                <div class="text-xl text-amber-400">
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                    </div>
+                <div class="tracking-wide prose prose-gray poppins-light-italic">"Muy buen doctor, agradable y sin duda con un gran conocimiento en el área"</div>
+                <h5 class="text-base libre-baskerville-bold text-blue-900">Kevin Huerta</h5>
+</div>                    <div class="bg-white shadow-xl shadow-blue-100 rounded-2xl p-8 space-y-3 transition transform hover:-translate-y-2 duration-300">
+    <div class="bg-teal-200 h-12 w-12 flex justify-center items-center rounded-full poppins-bold text-blue-900 text-lg">M</div>
+                <div class="text-xl text-amber-400">
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                    </div>
+                <div class="tracking-wide prose prose-gray poppins-light-italic">"Excelente Dr, siempre comprometido con sus pacientes y también con sus alumnos. Siempre es considerado y tiene buen trato con las personas. Excelente ética profesional"</div>
+                <h5 class="text-base libre-baskerville-bold text-blue-900">M René Llamas</h5>
+</div>                    <div class="bg-white shadow-xl shadow-blue-100 rounded-2xl p-8 space-y-3 transition transform hover:-translate-y-2 duration-300">
+    <div class="bg-teal-200 h-12 w-12 flex justify-center items-center rounded-full poppins-bold text-blue-900 text-lg">E</div>
+                <div class="text-xl text-amber-400">
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                            <i class="lni lni-star-fat"></i>
+                                    </div>
+                <div class="tracking-wide prose prose-gray poppins-light-italic">"Excelente cirujano, capacitado y dedicado con un amplio conocimiento en su área. Además, es un excelente profesor universitario, siempre comprometido con la enseñanza y la formación de futuros médicos."</div>
+                <h5 class="text-base libre-baskerville-bold text-blue-900">Edith Selene Chávez Velazco</h5>
+</div>            </div>
+    <div class="flex justify-center">
+        <a href="https://www.doctoralia.com.mx/francisco-javier-gil-cervantes-2/cirujano-general-medico-general/zapopan" target="_blank">
+            <button class="bg-blue-700 text-white py-3 px-5 rounded-xl poppins-semibold transition transform focus:scale-95 focus:ring-2 ring-blue-300 hover:-translate-y-1 duration-300 hover:shadow-2xl shadow-blue-100">
+    Ver más Testimonios
+</button>        </a>
+    </div>
+</section><section class="px-5 py-10 md:py-16 space-y-10 relative z-0" data-aos="fade-up" data-aos-easing="ease-in-out" data-aos-duration="1000">
+    <div class="space-y-5 text-center max-w-6xl mx-auto relative z-20">
+        <span class="text-xl libre-baskerville-bold text-blue-900">Nuestro Trabajo</span>        <h2 class="libre-baskerville-bold text-4xl text-blue-900">Conoce un poco de nuestra trabajo y de nuestros pacientes</h2>        <div class="grid grid-cols-2 md:grid-cols-5 gap-10 pt-5">
+                        <div class="rounded-2xl overflow-hidden">
+                <a href="assets/images/videos/video-1.mp4" data-fancybox data-caption="Video">
+                    <img class="transform transition hover:scale-110 duration-300" src="assets/images/videos/video-1.webp"/>
+                </a>
+            </div>
+                        <div class="rounded-2xl overflow-hidden">
+                <a href="assets/images/videos/video-2.mp4" data-fancybox data-caption="Video">
+                    <img class="transform transition hover:scale-110 duration-300" src="assets/images/videos/video-2.webp"/>
+                </a>
+            </div>
+                        <div class="rounded-2xl overflow-hidden">
+                <a href="assets/images/videos/video-3.mp4" data-fancybox data-caption="Video">
+                    <img class="transform transition hover:scale-110 duration-300" src="assets/images/videos/video-3.webp"/>
+                </a>
+            </div>
+                        <div class="rounded-2xl overflow-hidden">
+                <a href="assets/images/videos/video-4.mp4" data-fancybox data-caption="Video">
+                    <img class="transform transition hover:scale-110 duration-300" src="assets/images/videos/video-4.webp"/>
+                </a>
+            </div>
+                        <div class="rounded-2xl overflow-hidden">
+                <a href="assets/images/videos/video-5.mp4" data-fancybox data-caption="Video">
+                    <img class="transform transition hover:scale-110 duration-300" src="assets/images/videos/video-5.webp"/>
+                </a>
+            </div>
+                        <div class="rounded-2xl overflow-hidden">
+                <a href="assets/images/videos/video-6.mp4" data-fancybox data-caption="Video">
+                    <img class="transform transition hover:scale-110 duration-300" src="assets/images/videos/video-6.webp"/>
+                </a>
+            </div>
+                        <div class="rounded-2xl overflow-hidden">
+                <a href="assets/images/videos/video-7.mp4" data-fancybox data-caption="Video">
+                    <img class="transform transition hover:scale-110 duration-300" src="assets/images/videos/video-7.webp"/>
+                </a>
+            </div>
+                        <div class="rounded-2xl overflow-hidden">
+                <a href="assets/images/videos/video-8.mp4" data-fancybox data-caption="Video">
+                    <img class="transform transition hover:scale-110 duration-300" src="assets/images/videos/video-8.webp"/>
+                </a>
+            </div>
+                        <div class="rounded-2xl overflow-hidden">
+                <a href="assets/images/videos/video-9.mp4" data-fancybox data-caption="Video">
+                    <img class="transform transition hover:scale-110 duration-300" src="assets/images/videos/video-9.webp"/>
+                </a>
+            </div>
+                        <div class="rounded-2xl overflow-hidden">
+                <a href="assets/images/videos/video-10.mp4" data-fancybox data-caption="Video">
+                    <img class="transform transition hover:scale-110 duration-300" src="assets/images/videos/video-10.webp"/>
+                </a>
+            </div>
+                    </div>
+    </div>
+</section><section class="bg-cover bg-center relative py-10 md:py-16" style="background-image: url('/assets/images/quirofano.jpeg');" data-aos="fade-up" data-aos-easing="ease-in-out" data-aos-duration="1000">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-9 gap-10 items-center relative z-20">
+        <div class="space-y-5 md:col-span-4 p-10 bg-blue-950 text-white rounded-2xl">
+            <h2 class="libre-baskerville-bold text-3xl md:text-4xl text-white">Contáctanos</h2>            <div class="poppins-regular text-base tracking-wide">
+    ¿Listo para transformar tu vida? Estamos aquí para responder todas tus preguntas y ayudarte a comenzar este emocionante viaje hacia una vida más saludable. Haz clic abajo y comunícate con nosotros. ¡Tu bienestar no puede esperar!
+</div>
+            <div>
+                <a href="/contacto">
+                    <button class="bg-white text-blue-700 py-3 px-5 rounded-xl poppins-semibold transition transform focus:scale-95 focus:ring-2 ring-blue-300 hover:-translate-y-1 duration-300 hover:shadow-2xl">
+    Contacto
+</button>                </a>
+            </div>
+        </div>
+    </div>
+    <div class="absolute z-10 bg-blue-900/70 mix-blend-multiply w-full h-full top-0"></div>
+</section>
+        <footer class="bg-blue-950">
+    <div class="max-w-6xl mx-auto px-5 py-10 md:py-16 block md:flex md:flex-row gap-10">
+        <div class="space-y-3 md:basis-1/2">
+            <img class="max-w-72" src="/assets/images/logo.svg" alt="Logo Dr. Francisco Javier Gil Cervantes">
+            <p class="text-white">Av Chapalita No. 1005 Col. Chapalita, CP 44500, Guadalajara Jalisco</p>
+            <p class="text-white">Lunes a Viernes de 9:00 a 13:00 y de 16:00 a 19:00</p>
+        </div>
+        <div class="md:basis-1/4">
+            <h5 class="text-white poppins-bold font-lg">Navegación</h5>
+            <ul class="space-y-3 poppins-light text-sm pt-5">
+                <li class=""><a href="/" class="w-full font-medium text-white focus:underline " aria-current="page" aria-label="inicio">Inicio</a></li>
+                <li class=""><a href="/nosotros" class="w-full font-medium text-white focus:underline " aria-label="nosotros">Nosotros</a></li>
+                <li class=""><a href="/servicios" class="w-full font-medium text-white focus:underline " aria-label="servicios">Servicios</a></li>
+                <li class=""><a href="/contacto" class="w-full font-medium text-white focus:underline " aria-label="contacto">Contacto</a></li>
+            </ul>
+        </div>
+        <div class="md:basis-1/4">
+            <h5 class="text-white poppins-bold font-lg">Síguenos en Redes</h5>
+            <ul class="pt-5 flex gap-5 text-4xl">
+                <li><a class="text-white hover:text-blue-200" href="https://www.facebook.com/DrFranciscoGilCervantes"><i class="lni lni-facebook-square"></i></a></li>
+                <li><a class="text-white hover:text-blue-200" href="https://www.instagram.com/drfrancisco_gil_cervantes/"><i class="lni lni-instagram"></i></a></li>
+            </ul>
+        </div>
+    </div>
+</footer>        <div class="gtranslate_wrapper"></div>
+        <script>window.gtranslateSettings = {"default_language":"es","native_language_names":true,"languages":["es","en"],"wrapper_selector":".gtranslate_wrapper","alt_flags":{"en":"usa","es":"mexico"}}</script>
+        <script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer></script>
+    </body>
+</html>

@@ -1,0 +1,1 @@
+<span class="text-xl libre-baskerville-bold text-white">{{ $slot }}</span>
